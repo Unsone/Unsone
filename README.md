@@ -6,20 +6,16 @@ I’m interested in **machine learning**, **artificial intelligence**, and a few
 
 ## Selected projects
 
-- **[KDA-Hybrid-LM](https://github.com/Unsone/KDA-Hybrid-LM)**: A small hybrid language model in PyTorch that combines linear attention and delta-rule memory updates with full attention. I’m exploring what gets lost when past tokens are compressed into a fixed-size state, and what a few full-attention layers might recover.
-- **[Verifiable Formal Reasoning](https://github.com/Unsone/Verifiable-Formal-Reasoning)**: The implementation and evaluation code for RuleGroundedProcessRL, a reinforcement learning project on verifiable reasoning in first-order logic. It includes a training pipeline and evaluations on ProverQA and ProofWriter.
-- **[Ledger-Agent](https://github.com/Unsone/Ledger-Agent)**: A local personal assistant that turns plain-language requests into plans, executes them with restricted tools, and keeps a record of its work in Obsidian.
+- **[KDA-Hybrid-LM](https://github.com/Unsone/KDA-Hybrid-LM)**: A small PyTorch language model that combines linear and full attention.
+- **[Verifiable Formal Reasoning](https://github.com/Unsone/Verifiable-Formal-Reasoning)**: Reinforcement learning for verifiable reasoning in first-order logic.
+- **[Ledger-Agent](https://github.com/Unsone/Ledger-Agent)**: A local personal assistant that runs tasks and logs its work in Obsidian.
 
-## Tools I make for myself
-
-I like making the software I use every day feel a little more like mine. [Quiet Night](https://github.com/Unsone/Quiet-Night), an Obsidian theme, is one example. Sometimes I make something simply because there’s one small detail I want to get right.
+I also make tools for myself, like [Quiet Night](https://github.com/Unsone/Quiet-Night), an Obsidian theme.
 
 ## Outside of code
 
-I love music. My music app has logged over 3,000 hours of listening, and my playlists jump from electronic music and rock to classical music and easy listening. I follow **TOGENASHI TOGEARI**, and I like hearing what changes when they play a song live: a longer pause or a rougher vocal can make a familiar song feel different.
+Music is a big part of my life: my music app has logged over 3,000 hours of listening. My playlists range from electronic music and rock to classical music and easy listening. My favorite band is **TOGENASHI TOGEARI**.
 
-I read literature, history, and philosophy. A novel can leave me thinking about a character long after I’ve finished it, while history and philosophy make me question things I usually take for granted. I write short essays, too, often starting with an ordinary scene that I can’t quite stop thinking about.
+There’s something I love about the slightly old-fashioned kind of thinking that literature, history, and philosophy invite. Some of it makes its way into my short essays. Biology is a particular fascination of mine, especially evolutionary theory.
 
-I like walking around the city without a fixed route. I also enjoy cycling, swimming, and archery. There’s a nice contrast between taking a random turn on a walk and having one small point to focus on at the archery range.
-
-I enjoy animation and occasionally play video games. I like seeing how a glance or a gesture can tell you something about an animated character, and how a game can tell you something about its world just by letting you get a little lost in it.
+Long walks through the city with no set route, cycling, swimming, and archery are some of my favorite ways to spend time away from a screen. For downtime indoors, there’s animation and the occasional video game.
